@@ -9,7 +9,7 @@ Desarrollo aplicaciones web para gestionar inventarios, procesar pagos y automat
 
 ## Selected projects / Proyectos destacados
 
-### [Stockly](https://github.com/josuetorres7806-crypto/stockly-Inventory-Management-SaaS) · Inventory SaaS
+### [Stockly](https://stockly-inventario-alpha.vercel.app/) · Inventory SaaS
 
 I built a multi-tenant inventory system with organization-specific roles, reports and recurring billing. Each team works with its own inventory and permissions.
 
